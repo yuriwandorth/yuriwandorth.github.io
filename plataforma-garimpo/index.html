@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Plataforma mudou de endereço</title>
+<script>
+  // Leva qualquer link antigo (…github.io/plataforma-garimpo/…) para o mesmo caminho no endereço novo.
+  var NOVO = 'https://plataforma-garimpo.web.app';
+  var p = location.pathname.replace(/^\/plataforma-garimpo/, '') || '/';
+  location.replace(NOVO + p + location.search + location.hash);
+</script>
+</head>
+<body style="font-family:sans-serif;padding:2rem">
+<p>A plataforma mudou de endereço. Se não for redirecionado(a), <a href="https://plataforma-garimpo.web.app">clique aqui</a>.</p>
+</body>
+</html>
